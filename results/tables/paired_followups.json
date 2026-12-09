@@ -1,0 +1,46 @@
+{
+  "small_class": {
+    "n": 23,
+    "delta_mean": -0.035,
+    "n_bp2_better": 12,
+    "best_bp1": -7.38,
+    "best_bp2": -7.433,
+    "implied_kd_bp1_um": 3.9,
+    "implied_kd_bp2_um": 3.6,
+    "joint": [
+      {
+        "conc_um": 10,
+        "f_both_alpha1": 0.5307,
+        "f_both_alpha10": 0.9188
+      },
+      {
+        "conc_um": 30,
+        "f_both_alpha1": 0.7912,
+        "f_both_alpha10": 0.9743
+      },
+      {
+        "conc_um": 100,
+        "f_both_alpha1": 0.9294,
+        "f_both_alpha10": 0.9925
+      },
+      {
+        "conc_um": 300,
+        "f_both_alpha1": 0.9756,
+        "f_both_alpha10": 0.9975
+      },
+      {
+        "conc_um": 1000,
+        "f_both_alpha1": 0.9926,
+        "f_both_alpha10": 0.9993
+      }
+    ]
+  },
+  "opposite_pair": {
+    "bp1_compound": "O=C(O)c1cc2ccccc2c2cc(Br)ccc12",
+    "bp1_score": -7.629,
+    "bp1_in_bp2": -7.193,
+    "bp2_compound": "O=c1oc2ccccc2c(O)c1-c1cccc(-c2c(O)c3ccccc3oc2=O)c1",
+    "bp2_score": -9.467,
+    "bp2_in_bp1": -6.221
+  }
+}
