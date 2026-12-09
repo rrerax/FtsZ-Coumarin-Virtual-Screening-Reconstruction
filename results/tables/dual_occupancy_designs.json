@@ -1,0 +1,107 @@
+{
+  "centre_gap_a": 23.43,
+  "linker_span_a": 17.2,
+  "equivalent_radii_a": {
+    "BP1": 2.92,
+    "BP2": 3.27
+  },
+  "design_A": {
+    "c_eff_mm": 77.36,
+    "gain_upper_kcal": -5.3,
+    "net_after_costs_kcal": -2.8,
+    "fold_in_kd_upper": 7956.2,
+    "fold_in_kd_net": 115.5,
+    "table": [
+      {
+        "span_a": 10,
+        "c_eff_mm": 396.42,
+        "gain_kd10um": -6.27,
+        "gain_kd100um": -4.91
+      },
+      {
+        "span_a": 12,
+        "c_eff_mm": 229.41,
+        "gain_kd10um": -5.95,
+        "gain_kd100um": -4.58
+      },
+      {
+        "span_a": 14,
+        "c_eff_mm": 144.47,
+        "gain_kd10um": -5.68,
+        "gain_kd100um": -4.31
+      },
+      {
+        "span_a": 16,
+        "c_eff_mm": 96.78,
+        "gain_kd10um": -5.44,
+        "gain_kd100um": -4.07
+      },
+      {
+        "span_a": 18,
+        "c_eff_mm": 67.97,
+        "gain_kd10um": -5.23,
+        "gain_kd100um": -3.86
+      },
+      {
+        "span_a": 20,
+        "c_eff_mm": 49.55,
+        "gain_kd10um": -5.04,
+        "gain_kd100um": -3.68
+      },
+      {
+        "span_a": 23,
+        "c_eff_mm": 32.58,
+        "gain_kd10um": -4.79,
+        "gain_kd100um": -3.43
+      }
+    ]
+  },
+  "design_B": {
+    "table": [
+      {
+        "conc_um": 1,
+        "f_a": 0.0826,
+        "f_b": 0.0826,
+        "f_both": 0.0083,
+        "f_both_alpha10": 0.0769
+      },
+      {
+        "conc_um": 3,
+        "f_a": 0.1775,
+        "f_b": 0.1775,
+        "f_both": 0.0533,
+        "f_both_alpha10": 0.36
+      },
+      {
+        "conc_um": 10,
+        "f_a": 0.25,
+        "f_b": 0.25,
+        "f_both": 0.25,
+        "f_both_alpha10": 0.7692
+      },
+      {
+        "conc_um": 30,
+        "f_a": 0.1875,
+        "f_b": 0.1875,
+        "f_both": 0.5625,
+        "f_both_alpha10": 0.9278
+      },
+      {
+        "conc_um": 100,
+        "f_a": 0.0826,
+        "f_b": 0.0826,
+        "f_both": 0.8264,
+        "f_both_alpha10": 0.9794
+      },
+      {
+        "conc_um": 300,
+        "f_a": 0.0312,
+        "f_b": 0.0312,
+        "f_both": 0.9365,
+        "f_both_alpha10": 0.9933
+      }
+    ],
+    "conc_for_80pct_independent_um": 85.6,
+    "conc_for_80pct_alpha10_um": 11.7
+  }
+}
