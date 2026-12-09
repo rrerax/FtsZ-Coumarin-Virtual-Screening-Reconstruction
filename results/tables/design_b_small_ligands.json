@@ -1,0 +1,37 @@
+{
+  "subset": "<=15 heavy atoms",
+  "n": 23,
+  "equivalence_t_p": 0.5212,
+  "delta_mean": -0.035,
+  "scenarios": [
+    {
+      "scenario": "both at their best (upper bound)",
+      "kd_bp1_m": 3.894237732972413e-06,
+      "kd_bp2_m": 3.5610099809657773e-06,
+      "conc_alpha1_m": 3.15776053047025e-05,
+      "conc_alpha10_m": 4.278556764875956e-06
+    },
+    {
+      "scenario": "both at their median",
+      "kd_bp1_m": 1.618373482038346e-05,
+      "kd_bp2_m": 1.3418846625931478e-05,
+      "conc_alpha1_m": 0.00012534077761496167,
+      "conc_alpha10_m": 1.6962225182691434e-05
+    },
+    {
+      "scenario": "BP2 at best, BP1 at median",
+      "kd_bp1_m": 1.618373482038346e-05,
+      "kd_bp2_m": 3.5610099809657773e-06,
+      "conc_alpha1_m": 8.179719048540279e-05,
+      "conc_alpha10_m": 1.016556977713585e-05
+    },
+    {
+      "scenario": "both at their worst",
+      "kd_bp1_m": 3.626228651998194e-05,
+      "kd_bp2_m": 6.72566213713349e-05,
+      "conc_alpha1_m": 0.00043642868888393345,
+      "conc_alpha10_m": 5.817641321061273e-05
+    }
+  ],
+  "conc_80pct_practical_um": 81.8
+}
