@@ -1,0 +1,4 @@
+scope,n,pearson_r,pearson_p,spearman_r,spearman_p
+BP1,37,0.528,0.0008,0.543,0.0005
+BP2,53,0.743,0.0,0.771,0.0
+overall,90,0.737,0.0,0.737,0.0

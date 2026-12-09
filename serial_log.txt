@@ -1,0 +1,9 @@
+87 ligands x 2 pockets = 174 runs, 0 already recorded
+  10/174  9.9/min  eta 17 min
+  20/174  8.5/min  eta 18 min
+  30/174  8.6/min  eta 17 min
+  40/174  9.2/min  eta 15 min
+  50/174  9.0/min  eta 14 min
+  60/174  7.0/min  eta 16 min
+  70/174  7.5/min  eta 14 min
+  80/174  5.5/min  eta 17 min

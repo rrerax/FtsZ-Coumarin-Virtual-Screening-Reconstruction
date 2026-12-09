@@ -1,0 +1,32 @@
+ligands 88, runnable 83, excluded for size 5: L026, L042, L045, L047, L055
+runs: 166
+  10/166  40092.1/min  eta 0 min
+  20/166  46154.7/min  eta 0 min
+  30/166  46707.2/min  eta 0 min
+  40/166  46831.9/min  eta 0 min
+  50/166  48167.6/min  eta 0 min
+  60/166  48852.4/min  eta 0 min
+  70/166  49290.8/min  eta 0 min
+  80/166  49204.1/min  eta 0 min
+  90/166  74.4/min  eta 1 min
+  100/166  23.4/min  eta 3 min
+  110/166  14.3/min  eta 4 min
+  120/166  11.0/min  eta 4 min
+  130/166  10.4/min  eta 3 min
+  140/166  10.0/min  eta 3 min
+  150/166  9.9/min  eta 2 min
+  160/166  9.9/min  eta 1 min
+
+docked 166 / 176 in 1005s
+
+status:
+status
+cached                  84
+ok                      82
+excluded_hac_over_30    10
+
+by pocket:
+        count   mean    std    min    25%    50%   75%    max
+pocket                                                       
+BP1      83.0 -6.657  0.721 -8.478 -7.146 -6.732 -6.30 -4.701
+BP2      83.0 -7.389  0.984 -9.467 -7.922 -7.491 -6.81 -2.023

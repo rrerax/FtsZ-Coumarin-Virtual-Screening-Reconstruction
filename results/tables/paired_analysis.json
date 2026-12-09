@@ -1,0 +1,52 @@
+{
+  "n_paired": 83,
+  "excluded_for_size": 5,
+  "q1": {
+    "bp1_mean": -6.657,
+    "bp2_mean": -7.389,
+    "delta_mean": -0.732,
+    "delta_sd": 0.974,
+    "n_bp2_better": 70,
+    "n_bp1_better": 13,
+    "t_p": 1.295264025846855e-09,
+    "wilcoxon_p": 2.2331541110876016e-11,
+    "cohen_dz": -0.75
+  },
+  "q2": {
+    "spearman_hac_delta": -0.748,
+    "p": 4.489382558401868e-16,
+    "slope": -0.1367
+  },
+  "q3": {
+    "best_bp1": -8.478,
+    "best_bp2": -9.467,
+    "thresholds": {
+      "-9.0": {
+        "bp1": 0,
+        "bp2": 3,
+        "both": 0
+      },
+      "-8.0": {
+        "bp1": 1,
+        "bp2": 18,
+        "both": 1
+      },
+      "-7.5": {
+        "bp1": 9,
+        "bp2": 41,
+        "both": 8
+      }
+    },
+    "best_worst_of_two": {
+      "O=c1oc2cc3ccccc3cc2c2c1ccc1ccccc12": -8.478,
+      "O=c1cc(-c2cccc(O)c2)oc2c1ccc1ccccc12": -7.923,
+      "O=c1cc(-c2ccccc2)oc2c1ccc1ccc(O)cc12": -7.849,
+      "Oc1ccc2cc(-c3noc4cc(O)ccc34)ccc2c1": -7.795,
+      "N#CC1C=Cc2c(ccc3ccccc23)N1C(=O)c1ccccc1": -7.662
+    }
+  },
+  "q4": {
+    "pearson": 0.38,
+    "spearman": 0.434
+  }
+}
