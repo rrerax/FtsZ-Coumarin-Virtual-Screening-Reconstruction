@@ -1,0 +1,9 @@
+claim,pocket,n,rho_score_vs_quantity,p_value,rho_quantity_vs_size,partial_rho_given_size
+more hydrophobic residues -> stronger binding,BP1,84,-0.119,0.2803,-0.057,-0.119
+more hydrophobic residues -> stronger binding,BP2,84,-0.416,0.0001,0.599,0.024
+more hydrogen bonds -> stronger binding,BP1,84,-0.152,0.1668,0.086,-0.153
+more hydrogen bonds -> stronger binding,BP2,84,0.056,0.6124,-0.111,-0.034
+more residues contacted -> stronger binding,BP1,84,-0.201,0.0672,-0.11,-0.201
+more residues contacted -> stronger binding,BP2,84,-0.499,0.0,0.645,-0.068
+more polar contacts -> stronger binding,BP1,84,-0.093,0.4018,-0.017,-0.093
+more polar contacts -> stronger binding,BP2,84,0.082,0.4571,-0.131,-0.017
